@@ -1,0 +1,67 @@
+{
+  "English (Basic Latin)": {
+    "prefix": "regex-english",
+    "body": "[!-~]",
+    "description": "Detect English ASCII characters"
+  },
+  "Latin-1 Supplement (Western European)": {
+    "prefix": "regex-latin1",
+    "body": "[\\u0080-\\u00FF]",
+    "description": "Detect accented characters like é, ñ, ü, etc."
+  },
+  "Latin Extended-A": {
+    "prefix": "regex-latinA",
+    "body": "[\\u0100-\\u017F]",
+    "description": "Detect Central/Eastern European diacritics"
+  },
+  "Latin Extended-B": {
+    "prefix": "regex-latinB",
+    "body": "[\\u0180-\\u024F]",
+    "description": "Detect phonetic and minority language characters"
+  },
+  "Greek": {
+    "prefix": "regex-greek",
+    "body": "[\\u0370-\\u03FF]",
+    "description": "Detect Greek and Coptic characters"
+  },
+  "Cyrillic (Russian, Ukrainian, etc.)": {
+    "prefix": "regex-cyrillic",
+    "body": ["[\\u0400-\\u04FF]"],
+    "description": "Detect Cyrillic characters used in Russian, Ukrainian, and other languages"
+  }
+  "Arabic": {
+    "prefix": "regex-arabic",
+    "body": "[\\u0600-\\u06FF]",
+    "description": "Detect Arabic characters"
+  },
+  "Hebrew": {
+    "prefix": "regex-hebrew",
+    "body": "[\\u0590-\\u05FF]",
+    "description": "Detect Hebrew characters"
+  },
+  "Japanese Characters (Hiragana, Katakana, Kanji)": {
+    "prefix": "regex-japanese",
+    "body": "[\\u3040-\\u309F\\u30A0-\\u30FF\\u4E00-\\u9FAF]",
+    "description": "Detect Japanese characters using Unicode ranges"
+  },
+  "Korean (Hangul Syllables)": {
+    "prefix": "regex-korean",
+    "body": "[\\uAC00-\\uD7AF]",
+    "description": "Detect Korean Hangul syllables"
+  },
+  "Chinese (CJK Unified Ideographs)": {
+    "prefix": "regex-chinese",
+    "body": "[\\u4E00-\\u9FFF]",
+    "description": "Detect Chinese characters (shared with Japanese Kanji)"
+  },
+  "Thai": {
+    "prefix": "regex-thai",
+    "body": "[\\u0E00-\\u0E7F]",
+    "description": "Detect Thai characters"
+  },
+  "Hindi (Devanagari)": {
+    "prefix": "regex-hindi",
+    "body": "[\\u0900-\\u097F]",
+    "description": "Detect Hindi characters (Devanagari script)"
+  }
+}
