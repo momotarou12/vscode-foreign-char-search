@@ -28,7 +28,7 @@
     "prefix": "regex-cyrillic",
     "body": ["[\\u0400-\\u04FF]"],
     "description": "Detect Cyrillic characters used in Russian, Ukrainian, and other languages"
-  }
+  },
   "Arabic": {
     "prefix": "regex-arabic",
     "body": "[\\u0600-\\u06FF]",
